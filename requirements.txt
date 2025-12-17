@@ -28,7 +28,7 @@ pyOpenSSL==24.1.0
 queuelib==1.7.0
 requests==2.32.3
 requests-file==2.1.0
-Scrapy==2.11.2
+Scrapy==2.13.4
 service-identity==24.1.0
 six==1.16.0
 tldextract==5.1.2
